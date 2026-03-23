@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npx vite:*)",
+      "Bash(gh --version)",
+      "Bash(vercel --version)",
+      "Bash(git -C c:UsersuserDownloadswoop-v4-fullwoop-v4-fulleonews-modumath remote -v)"
+    ]
+  }
+}

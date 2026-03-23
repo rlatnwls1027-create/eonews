@@ -1,0 +1,17 @@
+{
+  "name": "eonews-modumath",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:eonews": "npm -w packages/eonews run dev",
+    "dev:modumath": "npm -w packages/modumath run dev",
+    "build:eonews": "npm -w packages/eonews run build",
+    "build:modumath": "npm -w packages/modumath run build",
+    "dev": "concurrently \"npm run dev:eonews\" \"npm run dev:modumath\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
